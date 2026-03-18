@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: Production Incident Tracker
+
+server:
+  port: 8030
